@@ -1,0 +1,50 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.tools/
+.direnv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Runtime and generated files
+*.log
+*.tmp
+tmp/
+reports/generated/
+backend/generated_reports/
+backend/storage/*
+!backend/storage/.gitkeep
+*.sqlite
+*.db
+
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+.env.local

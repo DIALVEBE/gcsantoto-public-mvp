@@ -1,0 +1,31 @@
+export type EvidenceReviewStatus = "pending_review" | "changes_requested" | "rejected" | "approved";
+
+export type EvidenceReviewItem = {
+  evidence_id: number;
+  owner_type: string;
+  original_filename: string;
+  storage_path?: string | null;
+  content_type?: string | null;
+  file_size?: number | null;
+  review_status: EvidenceReviewStatus;
+  review_note?: string | null;
+  created_at: string;
+  record_payload?: Record<string, string | number | boolean | null> | null;
+  year: number;
+  period: number;
+  record_description?: string | null;
+  group_id?: number | null;
+  group_name?: string | null;
+  teacher_id: number;
+  teacher_name: string;
+  subject_id?: number | null;
+  subject_name?: string | null;
+  program_id: number;
+  program_name: string;
+  faculty_id: number;
+  faculty_name: string;
+  division_id?: number | null;
+  division_name?: string | null;
+  headquarter_id: number;
+  headquarter_name: string;
+};

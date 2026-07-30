@@ -1,0 +1,1 @@
+"""Curriculum internationalization domain package."""
