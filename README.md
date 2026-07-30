@@ -2,20 +2,13 @@
 
 Version publica y simplificada de gcSantoto, enfocada en mostrar avances reales de seguimiento curricular sin publicar informacion sensible.
 
-## Alcance incluido
+## Funciones implementadas
 
 - Autenticacion local con roles academicos.
 - Modulos curriculares principales: Syllabus, Dimension Ambiental, Estrategias Pedagogicas, Internacionalizacion, Saber Pro e Innovacion.
 - Vista inicial simplificada para el MVP publico.
 - Generacion de un PDF de avance desde el backend.
 - Seed de demostracion con usuarios y datos ficticios.
-
-## Fuera de alcance publico
-
-- Dashboard institucional avanzado.
-- Modulo de notificaciones.
-- Operacion completa de Ruta SEA.
-- Datos reales, historicos privados, credenciales, buzones SMTP o documentos internos.
 
 ## Requisitos
 
